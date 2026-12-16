@@ -40,3 +40,12 @@ The `production` GitHub environment (deploys from `main` only) holds:
 | `CLOUDFLARE_ACCOUNT_ID` | The Cloudflare account                                       |
 
 `www.nleffers.dev` redirects to `nleffers.dev` with a Cloudflare redirect rule, set in the dashboard: a proxied `AAAA` record for `www` pointing to `100::`, and a single redirect from `www` to the root.
+
+## Dependencies
+
+Dependabot keeps the two dev dependencies, Prettier and wrangler, and the workflow's actions current:
+
+- **Alerts and security updates** are on in the repo's settings. A package with a known advisory shows up under the Security tab, and Dependabot tries to open a pull request that moves it to a fixed version.
+- **Version updates** are in [`.github/dependabot.yml`](.github/dependabot.yml). npm is checked weekly, with every minor and patch update in one pull request; major versions are ignored and done by hand. GitHub Actions are checked weekly, majors included, since actions are pinned to major tags like `@v7`.
+
+Dependabot's pull requests run the `check` job like any other; it uses no secrets. Merging one deploys, like any merge to `main`.
