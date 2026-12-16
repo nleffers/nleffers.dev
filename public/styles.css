@@ -104,3 +104,7 @@ footer {
   border-top: 1px solid var(--border);
   font-size: 0.9375rem;
 }
+
+footer a + a {
+  margin-left: 1.25rem;
+}
