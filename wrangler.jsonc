@@ -1,0 +1,18 @@
+// Cloudflare Workers static assets: the files in public/ only, no Worker script. One environment,
+// production; CI deploys it on every merge to main.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "nleffers-dev",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./public",
+    // A path that isn't a file gets the nearest 404.html, with a 404 status.
+    "not_found_handling": "404-page",
+  },
+  // Cloudflare creates the DNS record and certificate for the custom domain.
+  "routes": [{ "pattern": "nleffers.dev", "custom_domain": true }],
+  // Only served on nleffers.dev: no *.workers.dev URL, and no version or preview URLs. Both are
+  // written out, since an omitted value leaves whatever Cloudflare already has.
+  "workers_dev": false,
+  "preview_urls": false,
+}

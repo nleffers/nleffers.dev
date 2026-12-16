@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nick Leffers</title>
+    <meta name="description" content="Nick Leffers, software developer. Projects and links." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="intro">
+        <h1>Nick Leffers</h1>
+        <p class="lede">
+          Software developer. I build web applications and the work around them: data that stays
+          separated, deploys without downtime, backups that have been restored, and load tests
+          against a real target.
+        </p>
+      </header>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+
+        <ul class="projects">
+          <li class="project">
+            <h3>ChaosDesk</h3>
+            <p>
+              A multi-tenant help desk. Customers email a company's support address, the email
+              becomes a ticket, and agents work it in a web app. Postgres row-level security keeps
+              each company's data apart, deploys are blue/green, nightly backups have been restored,
+              and a load test checks it holds up at its design target. Every decision is written
+              down, with the options turned down.
+            </p>
+            <p class="stack">Rails 8.1 · Postgres 18 · Vue 3 · Cloudflare Workers · Docker</p>
+            <p class="links">
+              <a href="https://github.com/nleffers/chaos-desk-api">Source and write-up on GitHub</a>
+            </p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://github.com/nleffers">GitHub</a>
+    </footer>
+  </body>
+</html>

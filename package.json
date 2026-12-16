@@ -1,0 +1,17 @@
+{
+  "name": "nleffers-dev",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.2",
+    "wrangler": "^4.173.1"
+  },
+  "engines": {
+    "node": "^26"
+  }
+}
